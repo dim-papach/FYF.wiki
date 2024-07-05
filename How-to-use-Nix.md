@@ -24,6 +24,8 @@ Nix is particularly useful for data analysis tasks due to its ability to create 
 
 The purpose of `rix` is to specify the environment requirements using the `rix()` function provided by the package. When you call `rix()`, it generates a file named `default.nix`. This file is utilized by the Nix package manager to create the specified environment. Subsequently, you can utilize this environment for interactive work or to execute R scripts.
 
+This is really useful for a first draft of `default.nix` file, but if you need packages outside of R packages the syntax can get a little bit more complex. 
+
 # Quick Tutorial:
 
 ## How to use Nix
